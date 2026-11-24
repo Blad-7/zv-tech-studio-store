@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10162d">
+  <title>ZV Tech Studio — витрина приложений</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://telegram.org/js/telegram-web-app.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="store">
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ZV</span><span>ZV Tech Studio</span></a>
+  </header>
+<main class="shell" id="main">
+  <section class="hero" data-view="home">
+    <div class="hero-copy">
+      <p class="eyebrow">ZV Tech Studio</p>
+      <h1>Приложения<br>на каждый день</h1>
+      <p>Бесплатные тестовые версии для Android.</p>
+      <a class="button primary" href="index.html#catalog">Открыть каталог <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true"><i></i><b>ZV</b></div>
+  </section>
+  <section class="section" id="catalog" data-view="home catalog" aria-labelledby="catalog-title">
+    <div class="section-title"><h2 id="catalog-title">Каталог</h2><span>2 приложения</span></div>
+    <div class="products"><article class="product">
+  <div class="art art-drop" aria-hidden="true"><span class="orbit"></span><span class="glyph glyph-drop"></span></div>
+  <div class="product-body">
+    <p class="meta">Android</p>
+    <h3>Водопойка</h3>
+    <p class="description">Учитывайте воду и напитки, задавайте дневную цель и следите за прогрессом.</p>
+    <p class="availability">Бесплатная тестовая версия</p>
+    <div class="actions"><a class="button secondary" href="vodopoyka.html" aria-label="Подробнее о приложении Водопойка">Подробнее</a><a class="button primary apk-link" href="https://github.com/Blad-7/zv-vodopoyka-apk-test/releases/download/vodopoyka-test-1/Vodopoyka-1.0-test.apk" rel="noopener" aria-label="Скачать Водопойка для Android">Скачать <span aria-hidden="true">↓</span></a></div>
+  </div>
+</article>
+<article class="product">
+  <div class="art art-leaf" aria-hidden="true"><span class="orbit"></span><span class="glyph glyph-leaf"></span></div>
+  <div class="product-body">
+    <p class="meta">Android · 1.0.0, сборка 2</p>
+    <h3>Нутрициолог</h3>
+    <p class="description">Ведите дневник питания, отслеживайте показатели рациона и историю веса.</p>
+    <p class="availability">Бесплатная тестовая версия</p>
+    <div class="actions"><a class="button secondary" href="nutrigovernor.html" aria-label="Подробнее о приложении Нутрициолог">Подробнее</a><a class="button primary apk-link" href="https://github.com/Blad-7/zv-nutrigovernor-apk-test/releases/download/nutri-test-1.0.0-build2/NutriGOVERNOR-1.0.0-build2-release.apk" rel="noopener" aria-label="Скачать Нутрициолог для Android">Скачать <span aria-hidden="true">↓</span></a></div>
+  </div>
+</article></div>
+  </section>
+  <section class="section placeholder" id="purchases" data-view="purchases" aria-labelledby="purchases-title">
+    <h2 id="purchases-title">Мои покупки</h2>
+    <p>История покупок в разработке. Тестовые APK можно скачать из каталога.</p>
+    <a class="button secondary" href="index.html#catalog">В каталог</a>
+  </section>
+  <section class="section placeholder" id="support" data-view="support" aria-labelledby="support-title">
+    <h2 id="support-title">Поддержка</h2>
+    <p>Форма обращения в разработке. Вопрос об установке можно задать в Telegram-боте командой <code>/support</code>.</p>
+    <a class="button primary external-link" href="https://t.me/ZVTechStudioBot" rel="noopener">Открыть Telegram-бота</a>
+  </section>
+</main>
+<nav class="tabs" aria-label="Разделы витрины">
+  <a href="index.html" data-tab="home"><span class="nav-icon nav-home" aria-hidden="true"></span>Главная</a>
+  <a href="index.html#catalog" data-tab="catalog"><span class="nav-icon nav-grid" aria-hidden="true"></span>Каталог</a>
+  <a href="index.html#purchases" data-tab="purchases"><span class="nav-icon nav-bag" aria-hidden="true"></span>Мои покупки</a>
+  <a href="index.html#support" data-tab="support"><span class="nav-icon nav-help" aria-hidden="true">?</span>Поддержка</a>
+</nav>
+</body>
+</html>
