@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "sku": "nutrigovernor",
+      "name": "Нутрициолог - тестовая версия",
+      "stars": 0,
+      "trial_days": 0,
+      "parent": null,
+      "description": "Персональный помощник по питанию.\n\n• Индивидуальный профиль\n• Контроль питания\n• Работа с пищевыми добавками",
+      "version": "",
+      "release_notes": "",
+      "icon": "assets/nutrigovernor.png",
+      "banner": "design/orange/nutrigovernor.png",
+      "delivery": "https://github.com/Blad-7/zv-nutrigovernor-apk-test/releases/download/nutri-test-1.0.0-build2/NutriGOVERNOR-1.0.0-build2-release.apk"
+    },
+    {
+      "sku": "symptoms-pro",
+      "name": "Симптомы PRO — тестовая версия",
+      "stars": 0,
+      "trial_days": 0,
+      "parent": null,
+      "description": "Персональный дневник здоровья.\n\n• Регистрация симптомов\n• Фотографии симптомов\n• Учёт лекарственных препаратов\n• История наблюдений",
+      "version": "",
+      "release_notes": "",
+      "icon": "assets/symptoms-pro.png",
+      "banner": "design/orange/symptoms-pro.png",
+      "delivery": "https://github.com/Blad-7/zv-symptoms-pro-apk-test/releases/download/symptoms-test-1/SymptomsPRO-1.0-test.apk"
+    },
+    {
+      "sku": "vodopoyka",
+      "name": "Водопойка — тестовая версия",
+      "stars": 0,
+      "trial_days": 0,
+      "parent": null,
+      "description": "Персональный помощник по контролю водного баланса.\n\n• Расчёт дневной нормы воды\n• Учёт выпитых напитков\n• Напоминания\n• Статистика потребления",
+      "version": "",
+      "release_notes": "",
+      "icon": "assets/vodopoyka.png",
+      "banner": "design/orange/vodopoyka.png",
+      "delivery": "https://github.com/Blad-7/zv-vodopoyka-apk-test/releases/download/vodopoyka-test-1/Vodopoyka-1.0-test.apk"
+    }
+  ]
+}
