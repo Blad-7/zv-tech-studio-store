@@ -131,3 +131,30 @@ h1, h2, h3, p { margin-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 
+
+/* ZV Orange 2.0 */
+:root {
+  --navy:#0b0b0d; --panel:#19191c; --card:#19191c;
+  --ink:#faf7f2; --muted:#c6c0b9; --purple:#ff8500;
+}
+body { background:radial-gradient(ellipse at 85% 0%,#422008 0,transparent 42%),repeating-linear-gradient(135deg,#101012 0 2px,#0b0b0d 2px 6px); color:var(--ink); }
+a:focus-visible { outline-color:#ffb45c; }
+.brand-mark,.hero-logo { border-radius:12px; background:#fff; }
+.hero { border-color:#a94e12; background:linear-gradient(125deg,#151518 20%,#2c2019 65%,#8d3505); box-shadow:inset 0 0 24px #ff790022,0 8px 30px #0008; }
+.eyebrow,.back { color:#ffb45c; }
+.hero p:not(.eyebrow),.section-title span,.placeholder p { color:#e4d9ce; }
+.hero-art::before,.hero-art::after,.hero-art i { border-color:#ff8a0055; }
+.hero-logo { transform:translate(-50%,-50%); box-shadow:0 0 28px #ff850066; }
+.product,.placeholder { border:1px solid #77401d; box-shadow:0 8px 24px #0006; }
+.art-drop,.art-leaf,.art-symptoms { background:radial-gradient(ellipse at center,#65330e 0,#242020 55%,#111114 100%); border-bottom:1px solid #a34b17; }
+.orbit,.orbit::before,.orbit::after { border-color:#ff8a0044; }
+.launcher { width:78px;height:78px;filter:drop-shadow(0 4px 10px #0009); }
+.availability { color:#ffb45c; }
+.primary,.hero .primary { background:linear-gradient(180deg,#ffb33d,#ff7900); color:#201005; border-color:#ffb45c; box-shadow:0 2px 12px #ff790033; }
+.primary:hover,.hero .primary:hover { background:#ffb45c; }
+.secondary { background:#242426; border-color:#a75c26; color:#ffd0a0; }
+.secondary:hover { background:#38271c; }
+.tabs { background:#141416; border-color:#794019; }
+.tabs a { color:#d5cdc5; }
+.tabs a[aria-current="page"] { background:#40230e; color:#ffb45c; box-shadow:inset 0 0 0 1px #ff8500; }
+@media(max-width:620px) { .hero-art { opacity:.65; } }
