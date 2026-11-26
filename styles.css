@@ -69,6 +69,16 @@ h1, h2, h3, p { margin-top: 0; }
 .art { position: relative; height: 136px; overflow: hidden; display: grid; place-items: center; isolation: isolate; }
 .art-drop { background: linear-gradient(124deg,#ccddff,#e6e9ff 62%,#e1d7fa); }
 .art-leaf { background: linear-gradient(124deg,#bcead8,#dff5da 62%,#eef5cc); }
+.art-symptoms { background: linear-gradient(124deg,#dfd0fb,#f2e5ff 62%,#f9e0ec); }
+.glyph-symptoms {
+  border-radius: 19px; background: linear-gradient(145deg,#aa83f4,#6644c5);
+  box-shadow: 0 12px 22px #6745ba40;
+}
+.glyph-symptoms::before, .glyph-symptoms::after {
+  content: ""; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+  width: 30px; height: 8px; border-radius: 4px; background: #fff;
+}
+.glyph-symptoms::after { width: 8px; height: 30px; }
 .orbit, .orbit::before, .orbit::after {
   position: absolute; content: ""; width: 240px; height: 240px; border: 1px solid #ffffffa0; border-radius: 50%;
   left: 50%; top: 50%; transform: translate(-50%, -50%);
