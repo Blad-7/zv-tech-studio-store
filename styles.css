@@ -24,10 +24,7 @@ a:focus-visible { outline: 3px solid #ae9bff; outline-offset: 4px; }
 .topbar, .shell { width: min(100% - 36px, 1000px); margin-inline: auto; }
 .topbar { padding: calc(19px + env(safe-area-inset-top)) 0 18px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 1rem; font-weight: 750; }
-.brand-mark {
-  display: grid; place-items: center; height: 39px; width: 39px; border-radius: 12px;
-  background: #7451ee; color: white; font-weight: 850; font-size: .88rem; letter-spacing: -.09em;
-}
+.brand-mark { display: block; width: 39px; height: 39px; object-fit: contain; }
 .hero {
   overflow: hidden; isolation: isolate; position: relative; z-index: 0;
   display: flex; align-items: center; min-height: 290px; padding: 34px 38px;
@@ -49,11 +46,10 @@ h1, h2, h3, p { margin-top: 0; }
 }
 .hero-art::after { width: 330px; height: 330px; }
 .hero-art i { width: 405px; height: 405px; }
-.hero-art b {
+.hero-logo {
   position: absolute; top: 50%; left: 48%; transform: translate(-50%, -50%) rotate(-12deg);
-  display: grid; place-items: center; width: 166px; aspect-ratio: 1; border-radius: 45px;
-  background: linear-gradient(145deg,#bd9bff,#7755ed 52%,#5032bb); color: #fff; font-size: 4.5rem;
-  font-weight: 850; letter-spacing: -.12em; box-shadow: 0 22px 60px #0d062d77;
+  width: 166px; height: auto; aspect-ratio: 1; object-fit: contain;
+  box-shadow: 0 22px 60px #0d062d77;
 }
 .section { margin-top: 33px; scroll-margin-top: 14px; }
 .section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
@@ -70,38 +66,17 @@ h1, h2, h3, p { margin-top: 0; }
 .art-drop { background: linear-gradient(124deg,#ccddff,#e6e9ff 62%,#e1d7fa); }
 .art-leaf { background: linear-gradient(124deg,#bcead8,#dff5da 62%,#eef5cc); }
 .art-symptoms { background: linear-gradient(124deg,#dfd0fb,#f2e5ff 62%,#f9e0ec); }
-.glyph-symptoms {
-  border-radius: 19px; background: linear-gradient(145deg,#aa83f4,#6644c5);
-  box-shadow: 0 12px 22px #6745ba40;
-}
-.glyph-symptoms::before, .glyph-symptoms::after {
-  content: ""; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
-  width: 30px; height: 8px; border-radius: 4px; background: #fff;
-}
-.glyph-symptoms::after { width: 8px; height: 30px; }
 .orbit, .orbit::before, .orbit::after {
   position: absolute; content: ""; width: 240px; height: 240px; border: 1px solid #ffffffa0; border-radius: 50%;
   left: 50%; top: 50%; transform: translate(-50%, -50%);
 }
 .orbit::before { width: 152px; height: 152px; }
 .orbit::after { width: 320px; height: 320px; }
-.glyph { position: relative; width: 63px; height: 63px; }
-.glyph-drop {
-  border-radius: 66% 4% 67% 64%; transform: rotate(-45deg);
-  background: linear-gradient(135deg,#a3c5ff,#537ff3 46%,#5947c7); box-shadow: 0 16px 23px #4d68d64a;
+.launcher { display: block; position: relative; width: 63px; height: 63px; object-fit: contain; }
+.launcher-adaptive {
+  display: grid; place-items: center; border-radius: 50%; overflow: hidden; background: #0b5fa5;
 }
-.glyph-drop::after {
-  content: ""; position: absolute; inset: 11px auto auto 10px; width: 29px; height: 28px;
-  border-radius: 100%; border: solid #e8edffad; border-width: 3px 0 0 3px;
-}
-.glyph-leaf {
-  width: 75px; height: 55px; transform: rotate(-24deg); border-radius: 90% 0 90% 8%;
-  background: linear-gradient(140deg,#9bd486,#42966c); box-shadow: 0 13px 22px #43866e49;
-}
-.glyph-leaf::after {
-  content: ""; position: absolute; left: 10px; top: 60%; width: 51px; height: 2px;
-  background: #dffbd7b3; transform: rotate(-23deg); border-radius: 2px;
-}
+.launcher-adaptive img { position: absolute; width: 126%; height: 126%; max-width: none; object-fit: contain; }
 .actions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
 .button {
   display: inline-flex; justify-content: center; align-items: center; gap: 8px; padding: 9px 14px;
@@ -146,7 +121,7 @@ h1, h2, h3, p { margin-top: 0; }
   .hero { padding: 23px 20px; min-height: 229px; border-radius: 24px; }
   .hero-copy { max-width: 81%; }
   .hero-art { width: 39%; opacity: .53; }
-  .hero-art b { width: 105px; font-size: 2.95rem; border-radius: 29px; left: 64%; }
+  .hero-logo { width: 105px; left: 64%; }
   .hero-art::before { width: 151px; height: 151px; left: 64%; }
   .hero-art::after { width: 203px; height: 203px; left: 64%; }
   .hero-art i { width: 257px; height: 257px; left: 64%; }
