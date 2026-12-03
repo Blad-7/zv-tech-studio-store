@@ -39,6 +39,19 @@
       "icon": "assets/vodopoyka.png",
       "banner": "design/orange/vodopoyka.png",
       "delivery": "https://github.com/Blad-7/zv-vodopoyka-apk-test/releases/download/vodopoyka-test-1/Vodopoyka-1.0-test.apk"
+    },
+    {
+      "sku": "zapiska",
+      "name": "Записки",
+      "stars": 0,
+      "trial_days": 0,
+      "parent": null,
+      "description": "",
+      "version": "1.0.0-dev",
+      "release_notes": "",
+      "icon": "",
+      "banner": "",
+      "delivery": "https://github.com/Blad-7/zv-tech-studio-store/releases/download/zapiska-v1.0.0-dev/app-debug.apk"
     }
   ]
 }
