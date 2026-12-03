@@ -46,11 +46,11 @@
       "stars": 0,
       "trial_days": 0,
       "parent": null,
-      "description": "",
+      "description": "Приложение для обмена записками. Бесплатная тестовая версия.",
       "version": "1.0.0-dev",
       "release_notes": "",
-      "icon": "",
-      "banner": "",
+      "icon": "assets/zapiska.png",
+      "banner": "design/orange/zapiska.png",
       "delivery": "https://github.com/Blad-7/zv-tech-studio-store/releases/download/zapiska-v1.0.0-dev/app-debug.apk"
     }
   ]
